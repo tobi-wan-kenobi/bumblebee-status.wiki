@@ -27,3 +27,101 @@ The following attributes are currently supported:
 Furthermore, each module can have separate configurations and separate states. The states are determined by the modules themselves, and in the theme, it is possible to specify all of the items above also on a per-status level.
 
 For a full example of a theme that uses all capabilities, please have a look at [solarized-powerline.json](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/bumblebee/themes/solarized-powerline.json).
+
+A very simple example could look like this (it's actually the current [default.json](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/bumblebee/themes/default.json):
+
+```
+{
+	"defaults": {
+		"prefix": " ",
+		"suffix" : " ",
+		"urgent": true
+	},
+	"date": {
+		"prefix": " "
+	},
+	"time": {
+		"prefix": " "
+	},
+	"memory": {
+		"prefix": " ram "
+	},
+	"cpu": {
+		"prefix": " cpu "
+	},
+	"disk": {
+		"prefix": " hdd "
+	},
+	"dnf": {
+		"prefix": " dnf "
+	},
+	"pasink": {
+		"states": {
+			"muted": {
+				"prefix": " audio(mute) "
+			},
+			"unmuted": {
+				"prefix": " audio "
+			}
+		}
+	},
+	"pasource": {
+		"states": {
+			"muted": {
+				"prefix": " mic(mute) "
+			},
+			"unmuted": {
+				"prefix": " mic "
+			}
+		}
+	},
+	"nic": {
+		"states": {
+			"wireless-up": {
+				"prefix": " wifi "
+			},
+			"wireless-down": {
+				"prefix": " wifi "
+			},
+			"wired-up": {
+				"prefix": " lan "
+			},
+			"wired-down": {
+				"prefix": " lan "
+			},
+			"tunnel-up": {
+				"prefix": " tun "
+			},
+			"tunnel-down": {
+				"prefix": " tun "
+			}
+		}
+	},
+	"battery": {
+		"states": {
+			"charged": {
+				"suffix": " full "
+			},
+			"charging": {
+				"suffix": " chr "
+			},
+			"discharging_critical": {
+				"prefix": " ! ",
+				"suffix": " dis "
+			},
+			"discharging_low": {
+				"suffix": " dis "
+			},
+			"discharging_medium": {
+				"suffix": " dis "
+			},
+			"discharging_high": {
+				"suffix": " dis "
+			},
+			"discharging_full": {
+				"suffix": " dis "
+			}
+		}
+	}
+}
+```
