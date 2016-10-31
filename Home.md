@@ -13,6 +13,12 @@ $ git clone git://github.com/tobi-wan-kenobi/i3bumblebee
 ## Required Python Modules
 Please have a look at [Available Modules](https://github.com/tobi-wan-kenobi/i3bumblebee/wiki/Available-Modules) to see which i3bumblebee modules require which Python modules. In general, if you do not use an i3bumblebee module, you don't need its dependencies.
 
+## Required tools
+Some of the modules rather uglish-ly parse the output of standard Linux commands to get their information. Those are:
+
+* *dnf* for the DNF module
+* *pactl* for the PulseAudio modules
+
 The full list of required Python modules is (modules from the [Python Standard Library](https://docs.python.org/2/library/) have been excluded):
 * psutil
 * pyroute2
