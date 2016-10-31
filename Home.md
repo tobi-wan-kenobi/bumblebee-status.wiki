@@ -9,6 +9,7 @@ Please note: So far, it this tool has only been tested on a single laptop using 
 4. [Examples](#examples)
 5. [Full Synopsis](#full-synopsis)
 6. [Further Details](#further-details)
+7. [Alternatives](#alternatives)
 
 
 ##Design Goals
@@ -113,5 +114,12 @@ optional arguments:
 
 * If you want to write your own module: [How to write a module](https://github.com/tobi-wan-kenobi/i3bumblebee/wiki/How-to-write-a-module) - Contributions are of course highly welcome an appreciated!
 * If you want to write your own theme: [How to write a theme](https://github.com/tobi-wan-kenobi/i3bumblebee/wiki/How-to-write-a-theme)
+
+##Alternatives
+
+If i3bumblebee doesn't work for you, I'd be grateful to hear why. Having said that, if you are searching for tools for the i3bar, here's some I found really great:
+
+* [i3blocks](https://github.com/vivien/i3blocks): I really like the modular concept and the flexibility in providing custom commands & clickable events (something still on the roadmap for i3bumblebee ;) )
+* [py3status](https://github.com/ultrabug/py3status): I used py3status for a really long time, really useful!
 
 Thanks a lot for reading until here, I hope you find this tool useful!
