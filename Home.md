@@ -69,7 +69,7 @@ bar {
 Restart i3wm and - that's it!
 
 ##Examples
-Here are some screenshots for all themes that currently exist:
+Here are some screenshots for all themes that currently exist (please note that for the "Powerline" themes, you need to select a font that supports the Powerline icons - see [Powerline Fonts](https://github.com/powerline/fonts)):
 
 Solarized Powerline (`-t solarized-powerline`):
 ![Solarized Powerline](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/powerline-solarized.png)
