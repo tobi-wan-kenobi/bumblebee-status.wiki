@@ -112,3 +112,4 @@ optional arguments:
 ##Further Details
 
 * If you want to write your own module: [How to write a module](https://github.com/tobi-wan-kenobi/i3bumblebee/wiki/How-to-write-a-module) - Contributions are of course highly welcome an appreciated!
+* If you want to write your own theme: [How to write a theme](https://github.com/tobi-wan-kenobi/i3bumblebee/wiki/How-to-write-a-theme)
