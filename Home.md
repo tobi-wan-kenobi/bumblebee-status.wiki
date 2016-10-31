@@ -1,6 +1,6 @@
 **i3bumblebee** creates status lines for the [i3 window manager](https://i3wm.org/). It follows the [i3bar protocol](https://i3wm.org/docs/i3bar-protocol.html).
 
-Please note: So far, it this tool has only been tested on a single Laptop (Fedora 24), so I'd be very grateful to hear any experiences and get some bug reports :)
+Please note: So far, it this tool has only been tested on a single laptop using Fedora 24, so I'd be very grateful to hear any experiences and get some bug reports or feature requests :)
 
 The main design goals are:
 * **Ease of use**: No configuration files, etc. Simply clone and put into your i3 configuration and you are good to go (hopefully...)
