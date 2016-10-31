@@ -2,7 +2,7 @@
 
 Please note: So far, it this tool has only been tested on a single laptop using Fedora 24, so I'd be very grateful to hear any experiences and get some bug reports or feature requests :)
 
-# Table of Contents
+##Table of Contents
 1. [Design Goals](#Design Goals)
 2. [Installation](#Installation)
 3. [Usage](#Usage)
@@ -11,20 +11,20 @@ Please note: So far, it this tool has only been tested on a single laptop using 
 6. [Further Details](#Further Details)
 
 
-# Design Goals
+##Design Goals
 * **Ease of use**: No configuration files, etc. Simply clone and put into your i3 configuration and you are good to go (hopefully...)
 * **Theming support**: What I was missing most in other solutions (although there are some excellent ones out there, such as [i3blocks](https://github.com/vivien/i3blocks)) was the possibility to easily change the look of the i3bar. For i3bumblebee, colors, icons, etc. are defined via a JSON-formatted theme file that is easy to extend and change.
 * **Modularity**: Adding new modules (functionality) should be straight forward
 
-# Installation
-## General
+##Installation
+### General
 ```
 $ git clone git://github.com/tobi-wan-kenobi/i3bumblebee
 ```
-## Required Python Modules
+### Required Python Modules
 Please have a look at [Available Modules](https://github.com/tobi-wan-kenobi/i3bumblebee/wiki/Available-Modules) to see which i3bumblebee modules require which Python modules. In general, if you do not use an i3bumblebee module, you don't need its dependencies.
 
-## Required tools
+### Required tools
 Some of the modules rather uglish-ly parse the output of standard Linux commands to get their information. Those are:
 
 * **dnf** for the DNF module
@@ -35,7 +35,7 @@ The full list of required Python modules is (modules from the [Python Standard L
 * pyroute2
 * netifaces
 
-# Usage
+##Usage
 
 Next, open your i3wm configuration and modify the **status_command** for your i3bar like this:
 
@@ -68,7 +68,7 @@ bar {
 
 Restart i3wm and - that's it!
 
-# Examples
+##Examples
 Here are some screenshots for all themes that currently exist:
 
 Solarized Powerline (`-t solarized-powerline`):
@@ -83,7 +83,7 @@ Powerline (`-t powerline`):
 Default (nothing or `-t default`):
 ![Default](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/default.png)
 
-# Full Synopsis
+##Full Synopsis
 ```
 $ /i3bumblebee
 usage: i3bumblebee [-h] [-m MODULES [MODULES ...]] [-l] [-t THEME]
@@ -109,6 +109,6 @@ optional arguments:
 
 ```
 
-# Further Details
+##Further Details
 
 * If you want to write your own module: [How to write a module](https://github.com/tobi-wan-kenobi/i3bumblebee/wiki/How-to-write-a-module) - Contributions are of course highly welcome an appreciated!
