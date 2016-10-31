@@ -121,5 +121,6 @@ If i3bumblebee doesn't work for you, I'd be grateful to hear why. Having said th
 
 * [i3blocks](https://github.com/vivien/i3blocks): I really like the modular concept and the flexibility in providing custom commands & clickable events (something still on the roadmap for i3bumblebee ;) )
 * [py3status](https://github.com/ultrabug/py3status): I used py3status for a really long time, really useful!
+* [i3bar with conky](https://i3wm.org/docs/user-contributed/conky-i3bar.html): Intriguing approach
 
 Thanks a lot for reading until here, I hope you find this tool useful!
