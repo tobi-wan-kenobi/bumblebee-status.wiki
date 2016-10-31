@@ -28,7 +28,7 @@ The full list of required Python modules is (modules from the [Python Standard L
 
 # Usage
 
-Next, open your i3wm configuration and modify the *status_command* for your i3bar like this:
+Next, open your i3wm configuration and modify the **status_command** for your i3bar like this:
 
 ```
 bar {
