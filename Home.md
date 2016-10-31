@@ -3,12 +3,12 @@
 Please note: So far, it this tool has only been tested on a single laptop using Fedora 24, so I'd be very grateful to hear any experiences and get some bug reports or feature requests :)
 
 ##Table of Contents
-1. [Design Goals](#Design-Goals)
-2. [Installation](#Installation)
-3. [Usage](#Usage)
-4. [Examples](#Examples)
-5. [Full Synopsis](#Full-Synopsis)
-6. [Further Details](#Further-Details)
+1. [Design Goals](#design-goals)
+2. [Installation](#installation)
+3. [Usage](#usage)
+4. [Examples](#examples)
+5. [Full Synopsis](#full-synopsis)
+6. [Further Details](#further-details)
 
 
 ##Design Goals
