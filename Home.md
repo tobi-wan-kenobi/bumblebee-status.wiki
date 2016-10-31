@@ -3,7 +3,7 @@
 Please note: So far, it this tool has only been tested on a single laptop using Fedora 24, so I'd be very grateful to hear any experiences and get some bug reports or feature requests :)
 
 ##Table of Contents
-1. [Design Goals](#Design Goals)
+1. [Design Goals](#Design-Goals)
 2. [Installation](#Installation)
 3. [Usage](#Usage)
 4. [Examples](#Examples)
