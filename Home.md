@@ -24,6 +24,8 @@ The full list of required Python modules is (modules from the [Python Standard L
 * pyroute2
 * netifaces
 
+# Usage
+
 Next, open your i3wm configuration and modify the *status_command* for your i3bar like this:
 
 ```
@@ -37,6 +39,8 @@ You can retrieve a list of modules and themes by entering:
 $ cd i3bumblebee
 $ ./i3bumblebee -l
 ```
+
+Some modules accept optional parameters, those are appended to the module name using "::" as separator.
 
 As a simple example, this is what my i3 configuration looks like:
 
@@ -52,3 +56,29 @@ bar {
 
 
 Restart i3wm and - that's it!
+
+# Full Synopsis
+```
+$ /i3bumblebee
+usage: i3bumblebee [-h] [-m MODULES [MODULES ...]] [-l] [-t THEME]
+                   [-i INTERVAL] [-s SPLIT]
+
+display system data in the i3bar
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -m MODULES [MODULES ...], --modules MODULES [MODULES ...]
+                        List of modules to load. The order of the list
+                        determines their order in the i3bar (from left to
+                        right)
+  -l, --list            List all available modules and themes
+  -t THEME, --theme THEME
+                        Specify which theme to use for drawing the
+                        modules
+  -i INTERVAL, --interval INTERVAL
+                        Specify the update interval
+  -s SPLIT, --split SPLIT
+                        Specify string to use for splitting modules and their
+                        arguments (defaults to "::")
+
+```
