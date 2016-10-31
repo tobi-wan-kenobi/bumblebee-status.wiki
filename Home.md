@@ -37,7 +37,7 @@ Some of the modules rather uglish-ly parse the output of standard Linux commands
 
 ##Usage
 
-Next, open your i3wm configuration and modify the **status_command** for your i3bar like this:
+Open your i3wm configuration and modify the **status_command** for your i3bar like this:
 
 ```
 bar {
