@@ -2,7 +2,7 @@
 Modules provide callbacks that are used by the framework to retrieve information.
 
 It's really straight-forward, to create a new module:
-* Create a new Python file in `<project path>/bumblebee/modules/` (the name of the Python file is the name of your module).
+* Create a new Python file in `<i3bumblebee folder>/bumblebee/modules/` (the name of the Python file is the name of your module).
 * In the file, create a class called `Module` that derives from `bumblebee.module.Module`.
 * Provide an implementation of the method def `data(self)` that returns a string (the data that should be displayed in the element)
 
