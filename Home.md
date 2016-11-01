@@ -78,6 +78,22 @@ By default, the following events are handled:
 * Right-click on a "pulseaudio" module opens pavucontrol
 * Mouse-Wheel up/down on a "pulseaudio" module raises/lowers the volume
 
+You can provide your own handlers using the `-e` switch. Event specifications have the following format:
+
+```
+<module name><splitter><mouse button ID><splitter><command to execute>
+```
+
+The splitter defaults to "::", the mouse button IDs are those of the i3bar (i.e. 1 for left mouse button, 2 for middle mouse button, 3 for right, etc.) and the command is simply a string that will be executed. In the string, you can use the following format identifiers:
+* name
+* instance
+* button
+
+For example:
+```
+-e disk::1::"nautilus {instance}"
+```
+
 ##Examples
 Here are some screenshots for all themes that currently exist (please note that for the "Powerline" themes, you need to select a font that supports the Powerline icons - see [Powerline Fonts](https://github.com/powerline/fonts)):
 
