@@ -13,6 +13,9 @@ Optionally, there's a few more callbacks you can provide, namely:
 * `def warning(self)`: Return `True` if the element should be displayed as being in warning state, > `False` otherwise
 * `def state(self)`: Return a string representing the current state of the element. This can then be used in a theme to determine how to draw the element. Look at the `battery` module for a sophisticated example of this.
 * `def next(self)`: Return `True` if the module wants to add another element in this iteration, `False` otherwise. This can be used if a module generates multiple elements for the bar.
+* `def instance(self)`: Return an instance name if your module runs multiple times (e.g. "disk" or "nic"). This instance is then available in the format string for any command that should be executed during a click
+
+To register default click event handlers, use `output.add_callback()` in the constructor (see e.g. "disk" for an example).
 
 If you want to be really nice, you can also provide module-level methods that will be used to produce helpful output if a user enters `i3bumblebee -l`:
 * `def usage()`: Return a string with usage instructions.
@@ -35,7 +38,7 @@ def description():
     return "Displays CPU utilization across all CPUs."
 
 class Module(bumblebee.module.Module):
-    def __init__(self, args):
+    def __init__(self, output, args):
         super(Module, self).__init__(args)
         self._perc = psutil.cpu_percent(percpu=False)
 
