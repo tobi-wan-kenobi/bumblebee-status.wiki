@@ -69,6 +69,15 @@ bar {
 
 Restart i3wm and - that's it!
 
+## Events
+By default, the following events are handled:
+* Mouse-Wheel on any module moves to the next/previous i3 workspace
+* Left-click on the "disk" module opens the specified path in nautilus
+* Left-click on either "memory" or "cpu" opens gnome-system-monitor
+* Left-click on a "pulseaudio" (or pasource/pasink) module toggles the mute state
+* Right-click on a "pulseaudio" module opens pavucontrol
+* Mouse-Wheel up/down on a "pulseaudio" module raises/lowers the volume
+
 ##Examples
 Here are some screenshots for all themes that currently exist (please note that for the "Powerline" themes, you need to select a font that supports the Powerline icons - see [Powerline Fonts](https://github.com/powerline/fonts)):
 
@@ -86,9 +95,9 @@ Default (nothing or `-t default`):
 
 ##Full Synopsis
 ```
-$ /i3bumblebee
-usage: i3bumblebee [-h] [-m MODULES [MODULES ...]] [-l] [-t THEME]
-                   [-i INTERVAL] [-s SPLIT]
+$ i3bumblebee -h
+usage: i3bumblebee [-h] [-m MODULES [MODULES ...]] [-e EVENTS [EVENTS ...]]
+                   [-l] [-t THEME] [-i INTERVAL] [-s SPLIT]
 
 display system data in the i3bar
 
@@ -98,15 +107,19 @@ optional arguments:
                         List of modules to load. The order of the list
                         determines their order in the i3bar (from left to
                         right)
+  -e EVENTS [EVENTS ...], --events EVENTS [EVENTS ...]
+                        List of click events that should be handled. Format
+                        is: <module name><splitter, see -s><button
+                        ID><splitter><command to execute>
   -l, --list            List all available modules and themes
   -t THEME, --theme THEME
-                        Specify which theme to use for drawing the
-                        modules
+                        Specify which theme to use for drawing the modules
   -i INTERVAL, --interval INTERVAL
                         Specify the update interval
   -s SPLIT, --split SPLIT
                         Specify string to use for splitting modules and their
-                        arguments (defaults to "::")
+                        arguments
+
 
 ```
 
