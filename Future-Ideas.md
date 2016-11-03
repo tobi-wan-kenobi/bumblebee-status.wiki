@@ -4,4 +4,5 @@
 * More modules
   * internet connectivity checker
   * custom click action / custom data displayer
+  * music player widget
 * Packaging (RPM, DEB,...)
