@@ -1,4 +1,4 @@
-**i3bumblebee** creates status lines for the [i3 window manager](https://i3wm.org/). It follows the [i3bar protocol](https://i3wm.org/docs/i3bar-protocol.html).
+**bumblebee-status** creates status lines for the [i3 window manager](https://i3wm.org/). It follows the [i3bar protocol](https://i3wm.org/docs/i3bar-protocol.html).
 
 Please note: So far, it this tool has only been tested on a single laptop using Fedora 24, so I'd be very grateful to hear any experiences and get some bug reports or feature requests :)
 
@@ -14,16 +14,16 @@ Please note: So far, it this tool has only been tested on a single laptop using 
 
 ##Design Goals
 * **Ease of use**: No configuration files, etc. Simply clone and put into your i3 configuration and you are good to go (hopefully...)
-* **Theming support**: What I was missing most in other solutions (although there are some excellent ones out there, such as [i3blocks](https://github.com/vivien/i3blocks)) was the possibility to easily change the look of the i3bar. For i3bumblebee, colors, icons, etc. are defined via a JSON-formatted theme file that is easy to extend and change.
+* **Theming support**: What I was missing most in other solutions (although there are some excellent ones out there, such as [i3blocks](https://github.com/vivien/i3blocks)) was the possibility to easily change the look of the i3bar. For bumblebee-status, colors, icons, etc. are defined via a JSON-formatted theme file that is easy to extend and change.
 * **Modularity**: Adding new modules (functionality) should be straight forward
 
 ##Installation
 ### General
 ```
-$ git clone git://github.com/tobi-wan-kenobi/i3bumblebee
+$ git clone git://github.com/tobi-wan-kenobi/bumblebee-status
 ```
 ### Required Python Modules
-Please have a look at [Available Modules](https://github.com/tobi-wan-kenobi/i3bumblebee/wiki/Available-Modules) to see which i3bumblebee modules require which Python modules. In general, if you do not use an i3bumblebee module, you don't need its dependencies.
+Please have a look at [Available Modules](https://github.com/tobi-wan-kenobi/bumblebee-status/wiki/Available-Modules) to see which bumblebee-status modules require which Python modules. In general, if you do not use an bumblebee-status module, you don't need its dependencies.
 
 The full list of required Python modules is (modules from the [Python Standard Library](https://docs.python.org/2/library/) have been excluded):
 * psutil
@@ -42,14 +42,14 @@ Open your i3wm configuration and modify the **status_command** for your i3bar li
 
 ```
 bar {
-	status_command = <path to i3bumblebee/i3bumblebee> -m <list of modules> -t <theme>
+	status_command = <path to bumblebee-status/bumblebee-status> -m <list of modules> -t <theme>
 }
 ```
 
 You can retrieve a list of modules and themes by entering:
 ```
-$ cd i3bumblebee
-$ ./i3bumblebee -l
+$ cd bumblebee-status
+$ ./bumblebee-status -l
 ```
 
 Some modules accept optional parameters, those are appended to the module name using "::" as separator.
@@ -61,7 +61,7 @@ bar {
 	font pango:Inconsolata 10
 	position top
 	tray_output none
-	status_command ~/src/i3bumblebee/i3bumblebee -m disk disk::/home nic cpu memory battery date::"%a, %b %d %Y" spacer time::"%H:%M CW %V" pasink pasource dnf -t solarized-powerline
+	status_command ~/src/bumblebee-status/bumblebee-status -m disk disk::/home nic cpu memory battery date::"%a, %b %d %Y" spacer time::"%H:%M CW %V" pasink pasource dnf -t solarized-powerline
 }
 
 ```
@@ -98,21 +98,21 @@ For example:
 Here are some screenshots for all themes that currently exist (please note that for the "Powerline" themes, you need to select a font that supports the Powerline icons - see [Powerline Fonts](https://github.com/powerline/fonts)):
 
 Solarized Powerline (`-t solarized-powerline`):
-![Solarized Powerline](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/powerline-solarized.png)
+![Solarized Powerline](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/powerline-solarized.png)
 
 Solarized (`-t solarized`):
-![Solarized](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/solarized.png)
+![Solarized](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/solarized.png)
 
 Powerline (`-t powerline`):
-![Powerline](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/powerline.png)
+![Powerline](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/powerline.png)
 
 Default (nothing or `-t default`):
-![Default](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/default.png)
+![Default](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/default.png)
 
 ##Full Synopsis
 ```
-$ i3bumblebee -h
-usage: i3bumblebee [-h] [-m MODULES [MODULES ...]] [-e EVENTS [EVENTS ...]]
+$ bumblebee-status -h
+usage: bumblebee-status [-h] [-m MODULES [MODULES ...]] [-e EVENTS [EVENTS ...]]
                    [-l] [-t THEME] [-i INTERVAL] [-s SPLIT]
 
 display system data in the i3bar
@@ -141,14 +141,14 @@ optional arguments:
 
 ##Further Details
 
-* If you want to write your own module: [How to write a module](https://github.com/tobi-wan-kenobi/i3bumblebee/wiki/How-to-write-a-module) - Contributions are of course highly welcome an appreciated!
-* If you want to write your own theme: [How to write a theme](https://github.com/tobi-wan-kenobi/i3bumblebee/wiki/How-to-write-a-theme)
+* If you want to write your own module: [How to write a module](https://github.com/tobi-wan-kenobi/bumblebee-status/wiki/How-to-write-a-module) - Contributions are of course highly welcome an appreciated!
+* If you want to write your own theme: [How to write a theme](https://github.com/tobi-wan-kenobi/bumblebee-status/wiki/How-to-write-a-theme)
 
 ##Alternatives
 
-If i3bumblebee doesn't work for you, I'd be grateful to hear why. Having said that, if you are searching for tools for the i3bar, here's some I found really great:
+If bumblebee-status doesn't work for you, I'd be grateful to hear why. Having said that, if you are searching for tools for the i3bar, here's some I found really great:
 
-* [i3blocks](https://github.com/vivien/i3blocks): I really like the modular concept and the flexibility in providing custom commands & clickable events (something still on the roadmap for i3bumblebee ;) )
+* [i3blocks](https://github.com/vivien/i3blocks): I really like the modular concept and the flexibility in providing custom commands & clickable events (something still on the roadmap for bumblebee-status ;) )
 * [py3status](https://github.com/ultrabug/py3status): I used py3status for a really long time, really useful!
 * [i3bar with conky](https://i3wm.org/docs/user-contributed/conky-i3bar.html): Intriguing approach
 
