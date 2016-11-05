@@ -27,7 +27,6 @@ Please have a look at [Available Modules](https://github.com/tobi-wan-kenobi/bum
 
 The full list of required Python modules is (modules from the [Python Standard Library](https://docs.python.org/2/library/) have been excluded):
 * psutil
-* pyroute2
 * netifaces
 
 ### Required tools
@@ -42,17 +41,20 @@ Open your i3wm configuration and modify the **status_command** for your i3bar li
 
 ```
 bar {
-	status_command = <path to bumblebee-status/bumblebee-status> -m <list of modules> -t <theme>
+	status_command = <path to bumblebee-status/bumblebee-status> -m <list of modules> -p <parameters> -t <theme>
 }
 ```
+
+Parameters generally are of the format `<module name>.<parameter name>`, for example: `time.format="%X"`
 
 You can retrieve a list of modules and themes by entering:
 ```
 $ cd bumblebee-status
-$ ./bumblebee-status -l
+$ ./bumblebee-status -l themes
+$ ./bumblebee-status -l modules
 ```
 
-Some modules accept optional parameters, those are appended to the module name using "::" as separator.
+If you want to use a module multiple times, you can assign an "alias" to it (mostly so that you can differentiate it in any on-click events). To do so, simply append `:<alias>` to the module name. If you do that, any parameter that you provide has to use the alias instead of the module name.
 
 As a simple example, this is what my i3 configuration looks like:
 
@@ -61,7 +63,7 @@ bar {
 	font pango:Inconsolata 10
 	position top
 	tray_output none
-	status_command ~/src/bumblebee-status/bumblebee-status -m disk disk::/home nic cpu memory battery date::"%a, %b %d %Y" spacer time::"%H:%M CW %V" pasink pasource dnf -t solarized-powerline
+        status_command ~/.i3/bumblebee-status/bumblebee-status -m nic disk:/ cpu memory battery date time pasink pasource dnf -p time.format="%H:%M CW %V" date.format="%a, %b %d %Y" -t solarized-powerline
 }
 
 ```
@@ -78,20 +80,28 @@ By default, the following events are handled:
 * Right-click on a "pulseaudio" module opens pavucontrol
 * Mouse-Wheel up/down on a "pulseaudio" module raises/lowers the volume
 
-You can provide your own handlers using the `-e` switch. Event specifications have the following format:
+You can provide your own handlers to any module by using the following "special" configuration parameters:
+
+* left-click
+* right-click
+* middle-click
+* wheel-up
+* wheel-down
+
+For example, to execute "pavucontrol" whenever you left-click on the nic module, you could write:
 
 ```
-<module name><splitter><mouse button ID><splitter><command to execute>
+$ bumblebee-status -p nic.left-click="pavucontrol"
 ```
 
-The splitter defaults to "::", the mouse button IDs are those of the i3bar (i.e. 1 for left mouse button, 2 for middle mouse button, 3 for right, etc.) and the command is simply a string that will be executed. In the string, you can use the following format identifiers:
+In the string, you can use the following format identifiers:
 * name
 * instance
 * button
 
 For example:
 ```
--e disk::1::"nautilus {instance}"
+$ bumblebee-status -p disk.left-click="nautilus {instance}"
 ```
 
 ##Examples
@@ -112,8 +122,8 @@ Default (nothing or `-t default`):
 ##Full Synopsis
 ```
 $ bumblebee-status -h
-usage: bumblebee-status [-h] [-m MODULES [MODULES ...]] [-e EVENTS [EVENTS ...]]
-                   [-l] [-t THEME] [-i INTERVAL] [-s SPLIT]
+usage: bumblebee-status [-h] [-m MODULES [MODULES ...]] [-l {modules,themes}]
+                        [-p PARAMETERS [PARAMETERS ...]] [-t THEME]
 
 display system data in the i3bar
 
@@ -123,20 +133,13 @@ optional arguments:
                         List of modules to load. The order of the list
                         determines their order in the i3bar (from left to
                         right)
-  -e EVENTS [EVENTS ...], --events EVENTS [EVENTS ...]
-                        List of click events that should be handled. Format
-                        is: <module name><splitter, see -s><button
-                        ID><splitter><command to execute>
-  -l, --list            List all available modules and themes
+  -l {modules,themes}, --list {modules,themes}
+                        List: 'modules', 'themes'
+  -p PARAMETERS [PARAMETERS ...], --parameters PARAMETERS [PARAMETERS ...]
+                        Provide configuration parameters to individual
+                        modules.
   -t THEME, --theme THEME
                         Specify which theme to use for drawing the modules
-  -i INTERVAL, --interval INTERVAL
-                        Specify the update interval
-  -s SPLIT, --split SPLIT
-                        Specify string to use for splitting modules and their
-                        arguments
-
-
 ```
 
 ##Further Details
