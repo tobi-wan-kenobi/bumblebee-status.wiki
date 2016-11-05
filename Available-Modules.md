@@ -10,6 +10,7 @@
 | memory | Shows available RAM, total amount of RAM and the percentage of available RAM.<br />![memory](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/memory.png) | psutil | 
 | nic | Displays the names, IP addresses and status of each available interface.<br />![nic](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/nic.png) | netifaces | 
 | pasink | Shows volume and mute status of the default PulseAudio Sink.<br />![pulseaudio](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/pulseaudio.png) | none | 
+| ping | Shows RTT for a configurable IP address<br /> ![ping](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/ping.png) | none |
 | pulseaudio | Alias for *pasink*<br />![pulseaudio](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/pulseaudio.png) | none | 
 | pasource | Shows volume and mute status of the default PulseAudio Source.<br />![pulseaudio](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/pulseaudio.png) | none | 
 | spacer | Draws an empty field.<br />![spacer](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/spacer.png) | none | 
