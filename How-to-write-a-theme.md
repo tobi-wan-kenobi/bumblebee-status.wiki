@@ -1,7 +1,9 @@
 Writing a new theme is relatively straight-forward:
 
-* Place a new JSON-formatted file into `<i3bumblebee folder>/bumblebee/themes/` (the name of the file is the name of the theme)
-* Fill the JSON file with your requirements
+* Place a new YAML-formatted file into `<i3bumblebee folder>/bumblebee/themes/` (the name of the file is the name of the theme)
+* Fill the YAML file with your requirements
+
+Alternatively, you can also use a JSON file with the same format. If both files are present, the YAML format will be preferred.
 
 Depending on the complexity of the theme, the second part can be either easy or slightly tricky :)
 
@@ -28,14 +30,79 @@ Furthermore, each module can have separate configurations and separate states. T
 
 For a full example of a theme that uses all capabilities, please have a look at [solarized-powerline.json](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/bumblebee/themes/solarized-powerline.json).
 
-A very simple example could look like this (it's actually the current [default.json](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/bumblebee/themes/default.json):
+A very simple example could look like this (it's actually the current [default.yaml](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/bumblebee/themes/default.yaml):
 
+```
+defaults: 
+ prefix: " "
+ suffix: " "
+ urgent: true
+ fg: "#aabbcc"
+date: 
+ prefix: " "
+time: 
+ prefix: " "
+memory: 
+ prefix: " ram "
+cpu: 
+ prefix: " cpu "
+disk: 
+ prefix: " hdd "
+dnf: 
+ prefix: " dnf "
+pasink: 
+ states: 
+  muted: 
+   prefix: " audio(mute) "
+  unmuted: 
+   prefix: " audio "
+pasource: 
+ states: 
+  muted: 
+   prefix: " mic(mute) "
+  unmuted: 
+   prefix: " mic "
+nic: 
+ states: 
+  "wireless-up": 
+   prefix: " wifi "
+  "wireless-down": 
+   prefix: " wifi "
+  "wired-up": 
+   prefix: " lan "
+  "wired-down": 
+   prefix: " lan "
+  "tunnel-up": 
+   prefix: " tun "
+  "tunnel-down": 
+   prefix: " tun "
+battery: 
+ states: 
+  charged: 
+   suffix: " full "
+  charging: 
+   suffix: " chr "
+  discharging_critical: 
+   prefix: " ! "
+   suffix: " dis "
+  discharging_low: 
+   suffix: " dis "
+  discharging_medium: 
+   suffix: " dis "
+  discharging_high: 
+   suffix: " dis "
+  discharging_full: 
+   suffix: " dis "
+```
+
+The same file in JSON notation looks like this:
 ```
 {
 	"defaults": {
 		"prefix": " ",
 		"suffix" : " ",
-		"urgent": true
+		"urgent": true,
+		"fg": "#aabbcc"
 	},
 	"date": {
 		"prefix": " "
