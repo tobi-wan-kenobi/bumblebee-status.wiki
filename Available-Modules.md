@@ -13,5 +13,5 @@
 | ping | Shows RTT for a configurable IP address<br /> ![ping](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/ping.png) | none |
 | pulseaudio | Alias for *pasink*<br />![pulseaudio](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/pulseaudio.png) | none | 
 | pasource | Shows volume and mute status of the default PulseAudio Source.<br />![pulseaudio](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/pulseaudio.png) | none | 
-| spacer | Draws an empty field.<br />![spacer](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/spacer.png) | none | 
+| spacer | Draws a simple text field. The contents of the field can be configured.<br />![spacer](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/screenshots/spacer.png) | none | 
 
