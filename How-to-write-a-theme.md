@@ -82,16 +82,16 @@ battery:
    suffix: " full "
   charging: 
    suffix: " chr "
-  discharging_critical: 
+  discharging-10: 
    prefix: " ! "
    suffix: " dis "
-  discharging_low: 
+  discharging-25: 
    suffix: " dis "
-  discharging_medium: 
+  discharging-50: 
    suffix: " dis "
-  discharging_high: 
+  discharging-80: 
    suffix: " dis "
-  discharging_full: 
+  discharging-100: 
    suffix: " dis "
 ```
 
@@ -172,20 +172,20 @@ The same file in JSON notation looks like this:
 			"charging": {
 				"suffix": " chr "
 			},
-			"discharging_critical": {
+			"discharging-10": {
 				"prefix": " ! ",
 				"suffix": " dis "
 			},
-			"discharging_low": {
+			"discharging-25": {
 				"suffix": " dis "
 			},
-			"discharging_medium": {
+			"discharging-50": {
 				"suffix": " dis "
 			},
-			"discharging_high": {
+			"discharging-80": {
 				"suffix": " dis "
 			},
-			"discharging_full": {
+			"discharging-100": {
 				"suffix": " dis "
 			}
 		}
