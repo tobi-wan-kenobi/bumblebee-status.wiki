@@ -2,6 +2,7 @@
 | ------------- |:-------------| -----|
 | battery      | Displays battery charge (in percent) and whether it is charging or discharging. Accepts a battery name as argument (this defaults to *BAT0*). <br /> ![battery](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/battery.png) | none | 
 | brightness      | Contributed by [@paxy97](https://github.com/paxy97) - thanks a lot!<br />Displays brightness percentage. Allows increase/decrease on scroll wheel (optional parameter steps which defaults to 2). <br /> ![brightness](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/brightness.png) | none | 
+| caffeine | Contributed by [@paxy97](https://github.com/paxy97) - thanks a lot!<br />Enables toggling whether the screen should turn off after some time or not.<br />![caffeine](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/caffeine.png) | None
 | cmus | Contributed by [@paxy97](https://github.com/paxy97) - thanks a lot!<br />Displays the current song and artist playing in cmus.<br />![cmus](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/cmus.png) | None |
 | cpu  | Displays CPU utilization across all CPUs.<br />![cpu](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/cpu.png)  | psutil | 
 | date | Displays the current date, using the optional format string as input for strftime.<br />![datetime](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/datetime.png) | none | 
