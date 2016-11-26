@@ -19,5 +19,5 @@
 | pulseaudio | Alias for *pasink*<br />![pulseaudio](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/pulseaudio.png) | none | 
 | pasource | Shows volume and mute status of the default PulseAudio Source.<br />![pasource](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/pasource.png) | none | 
 | spacer | Draws a simple text field. The contents of the field can be configured.<br />![spacer](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/spacer.png) | none | 
-| xrandr | Shows attached displays and their state (on|off).<br />![xrandr](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/xrandr.png) | none | 
+| xrandr | Shows attached displays and their state (on or off).<br />![xrandr](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/xrandr.png) | none | 
 
