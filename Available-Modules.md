@@ -10,6 +10,7 @@
 | datetime | Displays the current date and time, using the optional format string as input for strftime.<br />![datetime](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/datetime.png) | none | 
 | disk | Shows free diskspace, total diskspace and the percentage of free disk space. Accepts a path as argument (defaults to '/').<br />![disk](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/disk.png) | none | 
 | dnf |Checks DNF for updated packages and displays the number of <security>/<bugfixes>/<enhancements>/<other> pending updates.<br />![dnf](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/dnf.png) | none | 
+| layout | Contributed by [@Pseudonick47](https://github.com/Pseudonick47) - thanks a lot!<br />Displays the current keyboard layout and allows the user to cycle through a user-defined list of layouts.<br />![layout](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/layout.png) | none |
 | load | Displays CPU load in 1/5/15 minute averages.<br />![load](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/load.png) | none |
 | memory | Shows available RAM, total amount of RAM and the percentage of available RAM.<br />![memory](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/memory.png) | psutil | 
 | nic | Displays the names, IP addresses and status of each available interface.<br />![nic](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/nic.png) | netifaces | 
