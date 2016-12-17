@@ -125,24 +125,27 @@ Default (nothing or `-t default`):
 ##Full Synopsis
 ```
 $ bumblebee-status -h
-usage: bumblebee-status [-h] [-m MODULES [MODULES ...]] [-l {modules,themes}]
-                        [-p PARAMETERS [PARAMETERS ...]] [-t THEME]
+usage: bumblebee-status [-h] [-m MODULES [MODULES ...]] [-t THEME]
+                        [-p PARAMETERS [PARAMETERS ...]] [-l {modules,themes}]
 
 display system data in the i3bar
 
 optional arguments:
   -h, --help            show this help message and exit
   -m MODULES [MODULES ...], --modules MODULES [MODULES ...]
-                        List of modules to load. The order of the list
-                        determines their order in the i3bar (from left to
-                        right)
-  -l {modules,themes}, --list {modules,themes}
-                        List: 'modules', 'themes'
-  -p PARAMETERS [PARAMETERS ...], --parameters PARAMETERS [PARAMETERS ...]
-                        Provide configuration parameters to individual
-                        modules.
+                        Specify a space-separated list of modules to load. The
+                        order of the list determines their order in the i3bar
+                        (from left to right). Use <module>:<alias> to provide
+                        an alias in case you want to load the same module
+                        multiple times, but specify different parameters.
   -t THEME, --theme THEME
-                        Specify which theme to use for drawing the modules
+                        Specify the theme to use for drawing modules
+  -p PARAMETERS [PARAMETERS ...], --parameters PARAMETERS [PARAMETERS ...]
+                        Provide configuration parameters in the form of
+                        <module>.<key>=<value>
+  -l {modules,themes}, --list {modules,themes}
+                        Display a list of either available themes or available
+                        modules along with their parameters.
 ```
 
 ##Further Details
