@@ -20,6 +20,7 @@
 | ping | Shows RTT for a configurable IP address<br /> ![ping](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/ping.png) | none | ping |
 | pulseaudio | Alias for *pasink*<br />![pulseaudio](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/pulseaudio.png) | none | pactl |
 | pasource | Shows volume and mute status of the default PulseAudio Source.<br />![pasource](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/pasource.png) | none | pactl |
+| redshift | Shows current color temperature.<br />![redshift](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/redshift.png) | none | redshift |
 | spacer | Draws a simple text field. The contents of the field can be configured.<br />![spacer](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/spacer.png) | none | none |
 | xrandr | Shows attached displays and their state (on or off).<br />![xrandr](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/xrandr.png) | none | xrandr |
 
