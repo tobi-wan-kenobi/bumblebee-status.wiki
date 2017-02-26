@@ -2,8 +2,8 @@
 | ------------- |:-------------| -----| -----|
 | battery      | Displays battery charge (in percent) and whether it is charging or discharging. Accepts a battery name as argument (this defaults to *BAT0*). <br /> ![battery](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/battery.png) | none | none |
 | brightness      | Contributed by [@paxy97](https://github.com/paxy97) - thanks a lot!<br />Displays brightness percentage. Allows increase/decrease on scroll wheel (optional parameter steps which defaults to 2). <br /> ![brightness](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/brightness.png) | none | xbacklight |
-| caffeine | Contributed by [@paxy97](https://github.com/paxy97) - thanks a lot!<br />Enables toggling whether the screen should turn off after some time or not.<br />![caffeine](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/caffeine.png) | None | xset, notify-send |
-| cmus | Contributed by [@paxy97](https://github.com/paxy97) - thanks a lot!<br />Displays the current song and artist playing in cmus, and offers various controls (next, prev, shuffle, repeat, etc.)<br />![cmus](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/cmus.png) | None | cmus-remote |
+| caffeine | Contributed by [@paxy97](https://github.com/paxy97) - thanks a lot!<br />Enables toggling whether the screen should turn off after some time or not.<br />![caffeine](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/caffeine.png) | none | xset, notify-send |
+| cmus | Contributed by [@paxy97](https://github.com/paxy97) - thanks a lot!<br />Displays the current song and artist playing in cmus, and offers various controls (next, prev, shuffle, repeat, etc.)<br />![cmus](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/cmus.png) | none | cmus-remote |
 | cpu  | Displays CPU utilization across all CPUs.<br />![cpu](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/cpu.png)  | psutil | none |
 | date | Displays the current date, using the optional format string as input for strftime.<br />![date](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/date.png) | none | none |
 | time | Displays the current time, using the optional format string as input for strftime.<br />![time](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/time.png) | none | none |
@@ -22,5 +22,5 @@
 | pasource | Shows volume and mute status of the default PulseAudio Source.<br />![pasource](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/pasource.png) | none | pactl |
 | redshift | Shows current color temperature.<br />![redshift](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/redshift.png) | none | redshift |
 | spacer | Draws a simple text field. The contents of the field can be configured.<br />![spacer](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/spacer.png) | none | none |
+| weather | Contributed by [@paxy97](https://github.com/paxy97) - thanks a lot!<br />Displays the current temperature (retrieved from OpenWeatherMap) | urllib | none |
 | xrandr | Shows attached displays and their state (on or off).<br />![xrandr](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/xrandr.png) | none | xrandr |
-
