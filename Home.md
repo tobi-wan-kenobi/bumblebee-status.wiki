@@ -47,6 +47,13 @@ bar {
 
 Parameters generally are of the format `<module name>.<parameter name>`, for example: `time.format="%X"`
 
+In the same way, it is also possible to specify parameters that are not tied to a specific module. Right now, there is only one such parameter, the update interval:
+```
+ bar {
+	status_command = <path to bumblebee-status/bumblebee-status> -m <list of modules> -p interval=<update interval in seconds> <other parameters> -t <theme>
+}
+```
+
 You can retrieve a list of modules and themes by entering:
 ```
 $ cd bumblebee-status
@@ -63,7 +70,7 @@ bar {
 	font pango:Inconsolata 10
 	position top
 	tray_output none
-        status_command ~/.i3/bumblebee-status/bumblebee-status -m nic disk:home load cpu memory battery date time pasink pasource dnf -p time.format="%H:%M CW %V" date.format="%a, %b %d %Y" home.path=/home -t solarized-powerline
+        status_command ~/.i3/bumblebee-status/bumblebee-status -m nic disk:home load cpu memory battery date time pasink pasource dnf -p interval=2.5 time.format="%H:%M CW %V" date.format="%a, %b %d %Y" home.path=/home -t solarized-powerline
 }
 
 ```
