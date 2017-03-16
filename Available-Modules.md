@@ -1,5 +1,6 @@
 | Module Name        | Description           | Required Python modules  | Required commandline executables |
 | ------------- |:-------------| -----| -----|
+| amixer       | Contributed by [@zetxx](https://github.com/zetxx) - thanks a lot!<br />Displays amixer volume and allows to mute/unmute.<br /> ![amixer](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/amixer.png) | none | none |
 | battery      | Displays battery charge (in percent) and whether it is charging or discharging. Accepts a battery name as argument (this defaults to *BAT0*). <br /> ![battery](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/battery.png) | none | none |
 | brightness      | Contributed by [@paxy97](https://github.com/paxy97) - thanks a lot!<br />Displays brightness percentage. Allows increase/decrease on scroll wheel (optional parameter steps which defaults to 2). <br /> ![brightness](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/brightness.png) | none | xbacklight |
 | caffeine | Contributed by [@paxy97](https://github.com/paxy97) - thanks a lot!<br />Enables toggling whether the screen should turn off after some time or not.<br />![caffeine](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/caffeine.png) | none | xset, notify-send |
