@@ -2,7 +2,7 @@
 
 Please note: So far, it this tool has only been tested on a single laptop using Fedora 24, so I'd be very grateful to hear any experiences and get some bug reports or feature requests :)
 
-##Table of Contents
+## Table of Contents
 1. [Design Goals](#design-goals)
 2. [Installation](#installation)
 3. [Usage](#usage)
@@ -12,12 +12,12 @@ Please note: So far, it this tool has only been tested on a single laptop using 
 7. [Alternatives](#alternatives)
 
 
-##Design Goals
+## Design Goals
 * **Ease of use**: No configuration files, etc. Simply clone and put into your i3 configuration and you are good to go (hopefully...)
 * **Theming support**: What I was missing most in other solutions (although there are some excellent ones out there, such as [i3blocks](https://github.com/vivien/i3blocks)) was the possibility to easily change the look of the i3bar. For bumblebee-status, colors, icons, etc. are defined via a JSON-formatted theme file that is easy to extend and change.
 * **Modularity**: Adding new modules (functionality) should be straight forward
 
-##Installation
+## Installation
 ### General
 ```
 $ git clone git://github.com/tobi-wan-kenobi/bumblebee-status
@@ -35,7 +35,7 @@ Some of the modules rather uglish-ly parse the output of standard Linux commands
 * **dnf** for the DNF module
 * **pactl** for the PulseAudio modules
 
-##Usage
+## Usage
 
 Open your i3wm configuration and modify the **status_command** for your i3bar like this:
 
@@ -111,7 +111,7 @@ For example:
 $ bumblebee-status -p disk.left-click="nautilus {instance}"
 ```
 
-##Examples
+## Examples
 Here are some screenshots for all themes that currently exist (please note that for the "Powerline" themes, you need to select a font that supports the Powerline icons - see [Powerline Fonts](https://github.com/powerline/fonts)):
 
 Solarized Powerline (`-t solarized-powerline`):
@@ -129,7 +129,7 @@ Powerline (`-t powerline`):
 Default (nothing or `-t default`):
 ![Default](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/themes/default.png)
 
-##Full Synopsis
+## Full Synopsis
 ```
 $ bumblebee-status -h
 usage: bumblebee-status [-h] [-m MODULES [MODULES ...]] [-t THEME]
@@ -155,12 +155,12 @@ optional arguments:
                         modules along with their parameters.
 ```
 
-##Further Details
+## Further Details
 
 * If you want to write your own module: [How to write a module](https://github.com/tobi-wan-kenobi/bumblebee-status/wiki/How-to-write-a-module) - Contributions are of course highly welcome an appreciated!
 * If you want to write your own theme: [How to write a theme](https://github.com/tobi-wan-kenobi/bumblebee-status/wiki/How-to-write-a-theme)
 
-##Alternatives
+## Alternatives
 
 If bumblebee-status doesn't work for you, I'd be grateful to hear why. Having said that, if you are searching for tools for the i3bar, here's some I found really great:
 
