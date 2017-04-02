@@ -63,6 +63,13 @@ $ ./bumblebee-status -l modules
 
 If you want to use a module multiple times, you can assign an "alias" to it (mostly so that you can differentiate it in any on-click events). To do so, simply append `:<alias>` to the module name. If you do that, any parameter that you provide has to use the alias instead of the module name.
 
+For troubleshooting, you can write a debug log by providing the `-d` or `--debug` flag:
+```
+$ ./bumblebee-status -d -m <modules>
+```
+
+This will create a file called `debug.log` in the same directory as the `bumblebee-status` executable.
+
 As a simple example, this is what my i3 configuration looks like:
 
 ```
