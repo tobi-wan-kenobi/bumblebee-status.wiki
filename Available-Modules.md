@@ -1,3 +1,8 @@
+```
+$ bumblebee-status -l module
+# returns a list of all modules and their parameters
+```
+
 | Module Name        | Description           | Required Python modules  | Required commandline executables |
 | ------------- |:-------------| -----| -----|
 | amixer       | Contributed by [@zetxx](https://github.com/zetxx) - thanks a lot!<br />Displays amixer volume and allows to mute/unmute.<br /> ![amixer](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/amixer.png) | none | none |
