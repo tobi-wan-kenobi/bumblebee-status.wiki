@@ -25,6 +25,7 @@ $ bumblebee-status -l module
 | memory | Shows available RAM, total amount of RAM and the percentage of available RAM.<br />![memory](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/memory.png) | psutil | none |
 | mpd | Contributed by [@alrayyes](https://github.com/alrayyes) - thanks a lot!<br />Add support for mpd media player.<br />![mpd](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/mpd.png) | none | mpc |
 | nic | Displays the names, IP addresses and status of each available interface.<br />![nic](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/nic.png) | netifaces | none |
+| nvidiagpu | Contributed by [@RileyRedpath](https://github.com/RileyRedpath) - thanks a lot!<br />Displays GPU name, temperature and memory usage of NVIDIA GPUs. | none | nvidia-smi |
 | pacman | Contributed by [@Pseudonick47](https://github.com/Pseudonick47) - thanks a lot!<br />Displays pending updates for ArchLinux / pacman-based distributions<br />![pacman](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/pacman.png) | none | fakeroot, pacman |
 | pasink | Shows volume and mute status of the default PulseAudio Sink.<br />![pasink](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/pasink.png) | none | pactl |
 | ping | Shows RTT for a configurable IP address<br /> ![ping](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/ping.png) | none | ping |
