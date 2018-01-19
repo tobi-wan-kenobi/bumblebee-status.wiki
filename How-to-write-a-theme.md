@@ -23,9 +23,9 @@ The following attributes are currently supported:
 
 Furthermore, each module can have separate configurations and separate states. The states are determined by the modules themselves, and in the theme, it is possible to specify all of the items above also on a per-status level.
 
-For a full example of a theme that uses all capabilities, please have a look at [solarized-powerline.json](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/bumblebee/themes/solarized-powerline.json).
+For a full example of a theme that uses all capabilities, please have a look at [solarized-powerline.json](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/themes/solarized-powerline.json).
 
-A very simple example could look like this (it's actually the current [default.json](https://github.com/tobi-wan-kenobi/i3bumblebee/blob/master/bumblebee/themes/default.json):
+A very simple example could look like this (it's actually the current [default.json](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/themes/default.json):
 
 ```
 {
