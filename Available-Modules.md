@@ -14,6 +14,7 @@ $ bumblebee-status -l module
 | cpu  | Displays CPU utilization across all CPUs.<br />![cpu](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/cpu.png)  | psutil | none |
 | currency  | Contributed by [AntouanK](https://github.com/AntouanK) - thanks a lot!<br />Displays currency exchange rates.<br />![currency](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/currency.png) | requests | none |
 | date | Displays the current date, using the optional format string as input for strftime.<br />![date](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/date.png) | none | none |
+| deadbeef | Contributed by [WORD559](https://github.com/WORD559) - thanks a lot!<br/>Support for the deadbeef CLI music player. | none | none |
 | time | Displays the current time, using the optional format string as input for strftime.<br />![time](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/time.png) | none | none |
 | datetime | Displays the current date and time, using the optional format string as input for strftime.<br />![datetime](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/datetime.png) | none | none |
 | disk | Shows free diskspace, total diskspace and the percentage of free disk space. Accepts a path as argument (defaults to '/').<br />![disk](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/disk.png) | none | none |
