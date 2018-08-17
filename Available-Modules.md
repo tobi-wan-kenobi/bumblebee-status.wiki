@@ -3,8 +3,8 @@ $ bumblebee-status -l module
 # returns a list of all modules and their parameters
 ```
 
-| Module Name        | Description           | Required Python modules  | Required commandline executables |
-| ------------- |:-------------| -----| -----|
+| Module Name        | Description           | Required Python modules  | Required commandline executables | Notes |
+| ------------- |:-------------| -----| -----| -----|
 | amixer       | Contributed by [@zetxx](https://github.com/zetxx) - thanks a lot!<br />Displays amixer volume and allows to mute/unmute.<br /> ![amixer](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/amixer.png) | none | none |
 | battery      | Displays battery charge (in percent) and whether it is charging or discharging. Accepts a battery name as argument (this defaults to *BAT0*). <br /> ![battery](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/battery.png) | none | none |
 | bluetooth  | Contributed by [@brunosmmm](https://github.com/brunosmmm) - thanks a lot!<br />Displays the current bluetooth status and allows toggling.<br />![bluetooth](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/bluetooth.png) | none | dbus-send, bluez or blueman for toggling |
@@ -13,10 +13,10 @@ $ bumblebee-status -l module
 | cmus | Contributed by [@TheEdgeOfRage](https://github.com/TheEdgeOfRage) (the artist formerly known as paxy97) - thanks a lot!<br />Displays the current song and artist playing in cmus, and offers various controls (next, prev, shuffle, repeat, etc.)<br />![cmus](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/cmus.png) | none | cmus-remote |
 | cpu  | Displays CPU utilization across all CPUs.<br />![cpu](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/cpu.png)  | psutil | none |
 | currency  | Contributed by [AntouanK](https://github.com/AntouanK) - thanks a lot!<br />Displays currency exchange rates.<br />![currency](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/currency.png) | requests | none |
-| date | Displays the current date, using the optional format string as input for strftime.<br />![date](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/date.png) | none | none |
+| date | Displays the current date, using the optional format string as input for strftime.<br />![date](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/date.png) | none | none | Use `bumblebee-status -p date.left-click="gsimplecal"` to automatically open gsimplecal when left-clicking the widget |
 | deadbeef | Contributed by [WORD559](https://github.com/WORD559) - thanks a lot!<br/>Support for the deadbeef CLI music player. | none | none |
 | time | Displays the current time, using the optional format string as input for strftime.<br />![time](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/time.png) | none | none |
-| datetime | Displays the current date and time, using the optional format string as input for strftime.<br />![datetime](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/datetime.png) | none | none |
+| datetime | Displays the current date and time, using the optional format string as input for strftime.<br />![datetime](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/datetime.png) | none | none | Use `bumblebee-status -p date.left-click="gsimplecal"` to automatically open gsimplecal when left-clicking the widget |
 | disk | Shows free diskspace, total diskspace and the percentage of free disk space. Accepts a path as argument (defaults to '/').<br />![disk](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/disk.png) | none | none |
 | dnf | Checks DNF for updated packages and displays the number of <security>/<bugfixes>/<enhancements>/<other> pending updates.<br />![dnf](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/dnf.png) | none | dnf |
 | getcrypto | Contributed by [@Ryunaq](https://github.com/Ryunaq) - thanks a lot!<br />Displays the price of various crypto currencies.<br />![getcrypto](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/getcrypto.png) | requests | none |
