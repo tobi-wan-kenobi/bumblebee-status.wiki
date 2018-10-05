@@ -34,6 +34,7 @@ $ bumblebee-status -l module
 | mpd | Contributed by [@alrayyes](https://github.com/alrayyes) - thanks a lot!<br />Add support for mpd media player.<br />![mpd](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/mpd.png) | none | mpc |
 | notmuch_count | Contributed by [@abdoulayeYATERA](https://github.com/abdoulayeYATERA) - thanks a lot!<br />Displays the result of a `notmuch` query, with a configurable filter. | none | notmuch |
 | nic | Displays the names, IP addresses and status of each available interface.<br />![nic](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/nic.png) | netifaces | none |
+| spaceapi | Contributed by [@rad4day](https://github.com/rad4day) - thanks a lot!<br />Displays the state of hackerspaces (open, closed). | requests, json, time | none |
 | nvidiagpu | Contributed by [@RileyRedpath](https://github.com/RileyRedpath) - thanks a lot!<br />Displays GPU name, temperature and memory usage of NVIDIA GPUs. | none | nvidia-smi |
 | pacman | Contributed by [@Pseudonick47](https://github.com/Pseudonick47) - thanks a lot!<br />Displays pending updates for ArchLinux / pacman-based distributions<br />![pacman](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/pacman.png) | none | fakeroot, pacman |
 | pasink | Shows volume and mute status of the default PulseAudio Sink.<br />![pasink](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/pasink.png) | none | pactl |
