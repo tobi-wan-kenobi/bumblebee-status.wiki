@@ -4,7 +4,7 @@ The module will display all of your attached displays (i.e. if you connect or di
 
 If you click on the widget of an **enabled** display, it will get switched off (careful, don't click on that last active display...). If you left-click on the widget of an **disabled** display, it will be activated as the **left-most** display. Similarily, if you right-click instead, it will be activated as the **right-most** display.
 
-Also, there's a bit of "magic" attached to the module with regards to i3 configuration:
+Also, there's a bit of "magic" attached to the module with regards to i3 configuration (starting with 1.7.2, this only happens if you have the parameter xrandr.overwrite_i3config set to "true" explicitly):
 
 If you have a file called `~/.i3/config.template`, it will be used as basis for your i3 configuration whenever the display configuration changes (i.e. it will **override** the previous configuration!). After that, it will search for any files that either match the pattern `~/.i3/config.<this display>-<other displays>` or `~/.i3/config.<this display>` and append it to the i3 configuration template.
 
