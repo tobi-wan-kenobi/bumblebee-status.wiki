@@ -41,7 +41,7 @@ Open your i3wm configuration and modify the **status_command** for your i3bar li
 
 ```
 bar {
-	status_command = <path to bumblebee-status/bumblebee-status> -m <list of modules> -p <parameters> -t <theme>
+	status_command <path to bumblebee-status/bumblebee-status> -m <list of modules> -p <parameters> -t <theme>
 }
 ```
 
@@ -50,7 +50,7 @@ Parameters generally are of the format `<module name>.<parameter name>`, for exa
 In the same way, it is also possible to specify parameters that are not tied to a specific module. Right now, there is only one such parameter, the update interval:
 ```
  bar {
-	status_command = <path to bumblebee-status/bumblebee-status> -m <list of modules> -p interval=<update interval in seconds> <other parameters> -t <theme>
+	status_command <path to bumblebee-status/bumblebee-status> -m <list of modules> -p interval=<update interval in seconds> <other parameters> -t <theme>
 }
 ```
 
