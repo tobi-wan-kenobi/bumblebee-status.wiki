@@ -54,7 +54,7 @@ In the same way, it is also possible to specify parameters that are not tied to 
 }
 ```
 
-You can retrieve a list of modules and themes by entering:
+You can retrieve a list of modules (and their parameters) and themes by entering:
 ```
 $ cd bumblebee-status
 $ ./bumblebee-status -l themes
