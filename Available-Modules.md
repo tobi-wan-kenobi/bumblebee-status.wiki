@@ -6,7 +6,7 @@ $ bumblebee-status -l module
 | Module Name        | Description           | Required Python modules  | Required commandline executables | Notes |
 | ------------- |:-------------| -----| -----| -----|
 | amixer       | Contributed by [@zetxx](https://github.com/zetxx) - thanks a lot!<br />Displays amixer volume and allows to mute/unmute.<br /> ![amixer](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/amixer.png) | none | none |
-| apt     | Contributed by [@qba10](https://github.com/qba10) - thanks a lot!<br/>Displays APT package update information (<toupgrade>/<security>) | none | update-notifier-common | |
+| apt     | Contributed by [@qba10](https://github.com/qba10) - thanks a lot!<br/>Displays APT package update information (toupgrade/security) | none | update-notifier-common | |
 | arch-update | Contributed by [@lucassouto](https://github.com/lucassouto) - thanks a lot!<br />Shows pending updates for Arch LInux.<br /> | none | checkupdates (from pacman-contrib) |
 | battery      | Displays battery charge (in percent) and whether it is charging or discharging. Accepts a battery name as argument (this defaults to *BAT0*). <br /> ![battery](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/battery.png) | none | none |
 | battery_all      | Contributed by [@martindoublem](https://github.com/martindoublem) - thanks a lot!<br />Displays battery charge (in percent) and whether it is charging or discharging. Aggregates information about all available batteries.<br /> | none | none |
