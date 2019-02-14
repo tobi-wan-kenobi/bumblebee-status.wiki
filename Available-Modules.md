@@ -45,6 +45,7 @@ $ bumblebee-status -l module
 | ping | Shows RTT for a configurable IP address<br /> ![ping](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/ping.png) | none | ping |
 | pulseaudio | Alias for *pasink*<br />![pulseaudio](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/pulseaudio.png) | none | pactl |
 | pasource | Shows volume and mute status of the default PulseAudio Source.<br />![pasource](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/pasource.png) | none | pactl |
+| prime | Contributed by [@jeffeb3](https://github.com/jeffeb3) - thanks a lot!<br />Displays and changes the currently selected prime video card<br/> | none | prime-select |
 | redshift | Shows current color temperature.<br />![redshift](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/redshift.png) | none | redshift |
 | sensors | Contributed by [@mijoharas](https://github.com/mijoharas) - thanks a lot!<br />Displays sensor temperature and CPU frequency.<br />![sensors](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/sensors.png) | sensors | none |
 | sensors2 | Displays sensor values (temperature, fan, others). Also shows CPU frequency.<br />![sensors](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/sensors2.png) | sensors | none |
