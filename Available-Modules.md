@@ -45,6 +45,7 @@ $ bumblebee-status -l module
 | nic | Displays the names, IP addresses and status of each available interface.<br />![nic](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/nic.png) | netifaces | none |
 | pihole | Contributed by [@bbernhard](https://github.com/bbernhard) - thanks a lot!<br />Displays the pi-hole status (up/down) together with the number of ads that were blocked today. | requests | none |
 | spaceapi | Contributed by [@rad4day](https://github.com/rad4day) - thanks a lot!<br />Displays the state of hackerspaces (open, closed). | requests, json, time | none |
+| sun | Contributed by [@lonesomebyte537](lonesomebyte537) - thanks a lot!<br />Displays sunset/sunrise times based on your locatin. | requests, suntime | none |
 | system | Contributed by [@bbernhard](https://github.com/bbernhard) - thanks a lot!<br />Displays a menu for system tasks (shutdown, reboot, etc.). | tkinter | none |
 | nvidiagpu | Contributed by [@RileyRedpath](https://github.com/RileyRedpath) - thanks a lot!<br />Displays GPU name, temperature and memory usage of NVIDIA GPUs. | none | nvidia-smi |
 | pacman | Contributed by [@Pseudonick47](https://github.com/Pseudonick47) - thanks a lot!<br />Displays pending updates for ArchLinux / pacman-based distributions<br />![pacman](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/pacman.png) | none | fakeroot, pacman |
