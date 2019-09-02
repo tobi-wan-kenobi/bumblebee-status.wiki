@@ -1,5 +1,5 @@
 ```
-$ bumblebee-status -l module
+$ bumblebee-status -l modules
 # returns a list of all modules and their parameters
 ```
 
