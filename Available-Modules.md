@@ -44,6 +44,9 @@ $ bumblebee-status -l modules
 | notmuch_count | Contributed by [@abdoulayeYATERA](https://github.com/abdoulayeYATERA) - thanks a lot!<br />Displays the result of a `notmuch` query, with a configurable filter. | none | notmuch |
 | nic | Displays the names, IP addresses and status of each available interface.<br />![nic](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/nic.png) | netifaces | none |
 | pihole | Contributed by [@bbernhard](https://github.com/bbernhard) - thanks a lot!<br />Displays the pi-hole status (up/down) together with the number of ads that were blocked today. | requests | none |
+| pomodoro | Contributed by [@martindoublem](https://github.com/martindoublem), inspired by [@karthink](https://github.com/karthink) - thanks a lot!<br />Displays and runs. a Pomodoro timer.
+Left click to start timer, left click again to pause.
+Right click will cancel the timer. | none | none |
 | rss | Contributed by [@lonesomebyte537](lonesomebyte537) - thanks a lot!<br />Fetches rss news items and shows these as a news ticker.
 Left-clicking will open the full story in a browser.
 New stories are highlighted.
