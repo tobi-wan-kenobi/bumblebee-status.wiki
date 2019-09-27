@@ -7,7 +7,7 @@ bar {
 ### Show load and CPU usage and update every 10 seconds
 ```
 bar {
-     status_command ~/.i3/bumblebee-status/bumblebee-status -m load cpu -p interval=5
+     status_command ~/.i3/bumblebee-status/bumblebee-status -m load cpu -p interval=10
 }
 ```
 
