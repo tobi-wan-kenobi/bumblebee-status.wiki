@@ -48,6 +48,7 @@ $ bumblebee-status -l modules
 | pihole | Contributed by [@bbernhard](https://github.com/bbernhard) - thanks a lot!<br />Displays the pi-hole status (up/down) together with the number of ads that were blocked today. | requests | none |
 | pomodoro | Contributed by [@martindoublem](https://github.com/martindoublem), inspired by [@karthink](https://github.com/karthink) - thanks a lot!<br />Displays and runs. a Pomodoro timer. Left click to start timer, left click again to pause. Right click will cancel the timer. | none | none |
 | rss | Contributed by [@lonesomebyte537](lonesomebyte537) - thanks a lot!<br />Fetches rss news items and shows these as a news ticker. Left-clicking will open the full story in a browser. New stories are highlighted. | feedparser | none |
+| shell | Contributed by [@rrhuffy](https://github.com/rrhuffy) - thanks a lot!<br />Executes a command in shell and prints the result. | none | none |
 | spaceapi | Contributed by [@rad4day](https://github.com/rad4day) - thanks a lot!<br />Displays the state of hackerspaces (open, closed). | requests, json, time | none |
 | sun | Contributed by [@lonesomebyte537](lonesomebyte537) - thanks a lot!<br />Displays sunset/sunrise times based on your location. | requests, suntime | none |
 | system | Contributed by [@bbernhard](https://github.com/bbernhard) - thanks a lot!<br />Displays a menu for system tasks (shutdown, reboot, etc.). | tkinter | none |
