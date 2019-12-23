@@ -9,6 +9,8 @@ It's really straight-forward to create a new module:
 * Widgets offer a simple store-like interface to maintain state information (e.g. with `widget.set(<key>, <value>)` and `widget.get(<key>, <default>)`, you can set and retrieve arbitrary information).
 * The only mandatory parameter during widget-creation is the `full_text`, which can either be a string (that is displayed verbatim), or a callback to a method that receives a widget as parameter. This method should return a string (this is checked by unit tests!).
 
+If you are importing modules that are *not* in the Python Standard Library, please guard the imports with a try/except (look into the cpu.py module for an example).
+
 That's it!
 
 To register default click event handlers, use `engine.input.register_callback()` in the constructor (see e.g. "disk" for an example).
