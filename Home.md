@@ -61,6 +61,8 @@ $ ./bumblebee-status -l themes
 $ ./bumblebee-status -l modules
 ```
 
+Starting with v1.9.1, bumblebee-status also supports "pango" markup in the module output. To make use of that, simply specify the "--markup pango" parameter when starting bumblebee-status (`bumblebee-status --markup pango -m <list of modules>`
+
 If you want to use a module multiple times, you can assign an "alias" to it (mostly so that you can differentiate it in any on-click events). To do so, simply append `:<alias>` to the module name. If you do that, any parameter that you provide has to use the alias instead of the module name.
 
 For troubleshooting, you can write a debug log by providing the `-d` or `--debug` flag:
