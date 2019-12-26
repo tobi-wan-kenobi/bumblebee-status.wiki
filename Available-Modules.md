@@ -23,8 +23,7 @@ $ bumblebee-status -l modules
 | deezer | Contributed by [@wwmoraes](https://github.com/wwmoraes) - thanks a lot!<br/>Support for the deezer music player. | none | dbus |
 | docker_ps       | Contributed by [@jlopezzarza](https://github.com/jlopezzarza) - thanks a lot!<br />Displays state of the docker daemon and number of running instances<br /> | docker | none |
 | dunst  | Contributed by [@eknoes](https://github.com/eknoes) - thanks a lot!<br />Toggles dunst notifications<br/>![dunst](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/dunst.png) | dunst | none |
-| hddtemp | Contributed by [@somospocos](https://github.com/somospocos) - thanks a lot!<br />Fetches hard drive temperature data from a hddtemp daemon
-running on localhost and default port (7634) | hddtemp | none |
+| hddtemp | Contributed by [@somospocos](https://github.com/somospocos) - thanks a lot!<br />Fetches hard drive temperature data from a hddtemp daemon running on localhost and default port (7634) | hddtemp | none |
 | http_status | Contributed by [@valkheim](https://github.com/valkheim) - thanks a lot!<br />Displays HTTP status of a destination<br/>![http_status](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/http_status.png) | none | requests |
 | progress | Contributed by [@remi-dupre](https://github.com/remi-dupre) - thanks a lot!<br />Displays information on a current copy, based on the tool [progress](https://github.com/Xfennec/progress). | none | progress |
 | time | Displays the current time, using the optional format string as input for strftime.<br />![time](https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/screenshots/time.png) | none | none |
