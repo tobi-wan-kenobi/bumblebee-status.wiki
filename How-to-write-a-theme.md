@@ -1,6 +1,6 @@
 Writing a new theme is relatively straight-forward:
 
-* Place a new JSON-formatted file into `<i3bumblebee folder>/bumblebee/themes/` (the name of the file is the name of the theme)
+* Place a new JSON-formatted file into `~/.config/bumblebee-status/themes/` or `<i3bumblebee folder>/bumblebee/themes/` (the name of the file is the name of the theme)
 * Fill the file with your requirements
 
 Depending on the complexity of the theme, the second part can be either easy or slightly tricky :)
