@@ -14,6 +14,8 @@ The theme configuration is considered in the following order:
 The following attributes are currently supported:
 * **prefix** is data that is printed before the data element (e.g. an icon if you use a font that supports it)
 * **suffix** is data that is printed after the data element
+* **prefix_fg** is the foreground color of the prefix (requires pango markup)
+* **prefix_bg** is the background color of the prefix (requires pango markup)
 * **fg** is the font color
 * **bg** is the background color
 * **cycle** is a list that can be used *instead of* plain *fg* and *bg* colors to make the modules cycle through a set of colors (e.g. to alternate between two sets). See the `solarized` theme for an example of this
