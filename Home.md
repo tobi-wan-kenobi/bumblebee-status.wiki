@@ -142,9 +142,11 @@ Default (nothing or `-t default`):
 
 ## Full Synopsis
 ```
-$ bumblebee-status -h
 usage: bumblebee-status [-h] [-m MODULES [MODULES ...]] [-t THEME]
+                        [--markup MARKUP] [--iconmarkup ICONMARKUP]
                         [-p PARAMETERS [PARAMETERS ...]] [-l {modules,themes}]
+                        [--list-format {plain,markdown}] [-d] [-r]
+                        [-f LOGFILE] [-i ICONSET] [-a AUTOHIDE [AUTOHIDE ...]]
 
 display system data in the i3bar
 
@@ -158,12 +160,36 @@ optional arguments:
                         multiple times, but specify different parameters.
   -t THEME, --theme THEME
                         Specify the theme to use for drawing modules
+  --markup MARKUP       Specify the markup type of the output (e.g. 'pango')
+  --iconmarkup ICONMARKUP
+                        A Python format string that is valid Pango markup used
+                        for low level customization of icons on top of themes.
+                        There is no validation performed, this is delegated to
+                        the user. Used together with --markup=pango. Example:
+                        "<span foreground='#ffffff'
+                        background='#000000'>{}</span>". WARNING: highly
+                        experimental feature
   -p PARAMETERS [PARAMETERS ...], --parameters PARAMETERS [PARAMETERS ...]
                         Provide configuration parameters in the form of
                         <module>.<key>=<value>
   -l {modules,themes}, --list {modules,themes}
                         Display a list of either available themes or available
                         modules along with their parameters.
+  --list-format {plain,markdown}
+                        output format of -l, *must* be specified before -l
+  -d, --debug           Enable debug log, This will create '~/bumblebee-
+                        status-debug.log' by default, can be changed with the
+                        '-f' option
+  -r, --right-to-left   Draw widgets from right to left, rather than left to
+                        right (which is the default)
+  -f LOGFILE, --logfile LOGFILE
+                        Location of the debug log file
+  -i ICONSET, --iconset ICONSET
+                        Specify the name of an iconset to use (overrides theme
+                        default)
+  -a AUTOHIDE [AUTOHIDE ...], --autohide AUTOHIDE [AUTOHIDE ...]
+                        Specify a list of modules to hide when not in
+                        warning/error state
 ```
 
 ## Further Details
