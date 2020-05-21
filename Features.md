@@ -1,1 +1,7 @@
-Please see https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/docs/features.rst
+Please have a look at:
+
+https://bumblebee-status.readthedocs.io/en/master/introduction.html
+
+and
+
+https://bumblebee-status.readthedocs.io/en/master/features.html
