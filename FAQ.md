@@ -1,1 +1,3 @@
-Please have a look at https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/docs/FAQ.rst
+Please have a look at:
+
+https://bumblebee-status.readthedocs.io/en/master/FAQ.html
