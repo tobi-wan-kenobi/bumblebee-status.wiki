@@ -1,1 +1,3 @@
-Please see https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/docs/development/theme.rst
+Please have a look at:
+
+https://bumblebee-status.readthedocs.io/en/master/development/theme.html
