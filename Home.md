@@ -6,4 +6,4 @@ For documentation, please head over to:
 
 https://github.com/tobi-wan-kenobi/bumblebee-status/blob/main/README.md
 
-https://bumblebee-status.readthedocs.io/en/main/
+https://bumblebee-status.readthedocs.io/en/latest/
