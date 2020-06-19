@@ -1,3 +1,3 @@
 Please have a look at:
 
-https://bumblebee-status.readthedocs.io/en/master/themes.html
+https://bumblebee-status.readthedocs.io/en/latest/themes.html
