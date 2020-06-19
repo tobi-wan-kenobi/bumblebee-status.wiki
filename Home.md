@@ -4,6 +4,6 @@ Please note: So far, it this tool has only been tested on a single laptop using 
 
 For documentation, please head over to:
 
-https://github.com/tobi-wan-kenobi/bumblebee-status/blob/master/README.md
+https://github.com/tobi-wan-kenobi/bumblebee-status/blob/main/README.md
 
-https://bumblebee-status.readthedocs.io/en/master/
+https://bumblebee-status.readthedocs.io/en/main/
